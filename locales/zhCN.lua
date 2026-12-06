@@ -95,6 +95,7 @@ L.STANDARD_PROFILE_DESC1 =               "在游戏中启用插件。"
 L.STANDARD_PROFILE_DESC2 =               "手动应用于指定角色。每次只应用一个配置文件。"
 
 L.SET_LOAD_CONDITIONS =                  "设置加载条件"
+L.ENABLE_ADDONS =                        "启用插件"
 L.APPLY_PROFILE =                        "将配置文件应用到 %s" -- %s becomes a character name
 L.ADDONS =                               "插件"
 L.SAVE_ADDONS =                          "保存 %d 个插件" -- %d becomes a number

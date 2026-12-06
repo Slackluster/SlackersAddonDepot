@@ -95,6 +95,7 @@ L.STANDARD_PROFILE_DESC1 =               "在遊戲中啟用插件。"
 L.STANDARD_PROFILE_DESC2 =               "手動套用至指定角色。一次只套用一個設定檔。"
 
 L.SET_LOAD_CONDITIONS =                  "設定載入條件"
+L.ENABLE_ADDONS =                        "啟用插件"
 L.APPLY_PROFILE =                        "將設定檔套用至 %s" -- %s becomes a character name
 L.ADDONS =                               "插件"
 L.SAVE_ADDONS =                          "儲存 %d 個插件" -- %d becomes a number

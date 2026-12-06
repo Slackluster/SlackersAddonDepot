@@ -95,6 +95,7 @@ L.STANDARD_PROFILE_DESC1 =               "Activa addons durante el juego."
 L.STANDARD_PROFILE_DESC2 =               "Se aplican manualmente a personajes concretos. Aplica un perfil a la vez."
 
 L.SET_LOAD_CONDITIONS =                  "Establecer condiciones de carga"
+L.ENABLE_ADDONS =                        "Activar addons"
 L.APPLY_PROFILE =                        "Aplicar perfil a %s" -- %s becomes a character name
 L.ADDONS =                               "Addons"
 L.SAVE_ADDONS =                          "Guardar %d addons" -- %d becomes a number

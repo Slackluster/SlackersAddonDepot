@@ -95,6 +95,7 @@ L.STANDARD_PROFILE_DESC1 =               "게임 중 애드온을 활성화합�
 L.STANDARD_PROFILE_DESC2 =               "특정 캐릭터에게 수동으로 적용합니다. 한 번에 하나의 프로필만 적용합니다."
 
 L.SET_LOAD_CONDITIONS =                  "불러오기 조건 설정"
+L.ENABLE_ADDONS =                        "애드온 활성화"
 L.APPLY_PROFILE =                        "%s에게 프로필 적용" -- %s becomes a character name
 L.ADDONS =                               "애드온"
 L.SAVE_ADDONS =                          "애드온 %d개 저장" -- %d becomes a number

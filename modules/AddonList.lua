@@ -232,6 +232,19 @@ function app:CreateAddonList()
 					app.LoadConditionsPanel:Show()
 				end)
 			end
+			profile:CreateButton(L.ENABLE_ADDONS, function()
+				for i, addon in ipairs(app.Info.AddonList) do
+					if profileInfo.addons[addon.name] then
+						if addon.enabled ~= 2 then
+							app.Flag.Changed[i] = true
+						else
+							app.Flag.Changed[i] = nil
+						end
+					end
+				end
+				app.AddonListFrame.SearchBar:SetText("")
+				app:UpdateAddonList()
+			end)
 			local label
 			if app.Flag.SelectedCharacter == "All" then
 				label = L.ALL
