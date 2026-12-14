@@ -26,4 +26,4 @@ Other features:
 
 ## If you are experiencing issues
 - Check if the issue occurs with only this addon enabled, or if the issue is a feature you can disable from the addon's settings menu.
-- If you run into any issues or if you have other feedback, feel free to join the [Discord](https://discord.gg/FwWZZ39kPX) and ask in the `#slackers-addon-depot` channel, or create a [ticket on GitHub](https://github.com/Slackluster/SlackersAddonDepot/issues). :)
+- If you run into any issues or if you have other feedback, feel free to join the [Discord](https://discord.gg/WZRqhqSpvg) and ask in the `#slackers-addon-depot` channel, or create a [ticket on GitHub](https://github.com/Slackluster/SlackersAddonDepot/issues). :)
